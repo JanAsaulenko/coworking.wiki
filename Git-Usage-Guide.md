@@ -6,7 +6,7 @@ We name our branches like this: `jd/bug/LL-777-fix-user-avatar`, where:
 1. `jd/` - your initials abbreviation  (for John Doe it is `jd/`, for Andrew Wheeler - `aw/`).
 2. `bug/` - type of the corresponding story; can be only `bug/` or `task/` ("subtask" is a "task" too, except that fact it is under some user story ticket).
 3. `fix-user-avatar` - shortest description what your branch is about.
-4. `LL-777` - JIRA story ID.
+4. `LL-777` - story ID.
 
 No other special characters are allowed, except `/` and `-` for separating words.
 
